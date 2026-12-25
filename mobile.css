@@ -1,0 +1,47 @@
+@media(max-width:700px){
+ #start-screen{min-height:100vh;min-height:100svh;padding:clamp(10px,3vw,20px);align-items:safe center}
+ #start-screen>div,.menu-shell{min-width:0;max-width:100%}
+ .purple-home{display:grid;grid-template-columns:minmax(0,1fr);padding:0;min-height:0;aspect-ratio:auto;background:#eee6f8}
+ .purple-home::before{content:"";grid-area:1/1;display:block;aspect-ratio:1.6;background:url(assets/home-clean.png) 65% 54%/112% auto no-repeat;border-bottom:2px solid #c5b4da}
+ .purple-home .home-title{position:relative;inset:auto;grid-area:1/1;align-self:end;justify-self:start;width:52%;margin:0 0 10% 2%;pointer-events:none}
+ .purple-home .home-title-image{width:100%;height:auto}
+ .purple-home .home-lang{right:5px;top:4px;z-index:2;padding:2px;gap:1px}
+ .purple-home .home-lang button{min-width:44px;min-height:40px;padding:4px}
+ .purple-home .home-caption,html[lang='zh-Hant'] .purple-home .home-caption{position:static;width:auto;margin:0;padding:18px 12px 14px;text-align:center;font-size:clamp(15px,4vw,19px);line-height:1.45}
+ .purple-home .home-buttons{position:static;width:auto;margin:0;padding:0 clamp(12px,4vw,22px) 21px;gap:10px}
+ .purple-home .home-buttons button{min-height:48px;padding:10px 5px;font-size:clamp(14px,3.7vw,17px);line-height:1.25;gap:6px}
+ .home-legal{line-height:1.5;margin:10px 4px}
+ dialog{box-sizing:border-box;max-width:calc(100vw - 12px);max-height:90vh;max-height:90dvh;overscroll-behavior:contain}
+ dialog:not(.phone-ui):not(.pc-ui){overflow-y:auto}
+ dialog :is(fieldset,select,input,textarea),#c5-desktop :is(fieldset,select,input){min-width:0;max-width:100%;box-sizing:border-box}
+ dialog :is(p,label,button,li),.menu-shell,.c5-content{overflow-wrap:anywhere}
+ dialog button:not(.hot),.menu-shell button,.explore-nav button,.notebook-ui .notebook-tab{min-height:44px;white-space:normal}
+ dialog input:not([type=checkbox]),dialog select,#c5-desktop input:not([type=checkbox]),#c5-desktop select{font-size:16px!important}
+ .dialogue-row,.dialogue-body,.c5-composer input{min-width:0}
+ #c5-desktop .c5-top{flex-wrap:wrap}
+ .native-file-shell,.native-mail-layout,.native-notes-layout{min-width:0}
+ .native-preview,.native-mail-reader,.native-file-body,.native-note-page{min-width:0;overflow-wrap:anywhere}
+ #c5-desktop .c5-restore-content label{white-space:normal}
+ #c5-desktop .c5-restore-content select{width:100%}
+ .c5-compose-area{overscroll-behavior:contain}
+}
+@media(max-width:480px){
+ .native-mail-layout,.native-notes-layout,.native-file-shell{display:flex;flex-direction:column;overflow:auto;height:100%}
+ .native-mail-layout>.native-rail,.native-file-shell>.native-rail{display:flex;align-items:center;flex-wrap:wrap;gap:3px;padding:6px;flex:none}
+ .native-rail h2{margin:4px}
+ .native-mail-list,.native-file-list,.native-note-list{max-height:24vh;overflow:auto;flex:none}
+ .native-mail-reader,.native-note-page,.native-file-body{flex:1 0 auto;overflow:visible}
+ .native-messages-layout{grid-template-columns:67px minmax(0,1fr)}
+ .native-conversation .c5-bubble{max-width:100%}
+ .c5-thread{min-height:0}
+ .c5-taskbar{overflow-x:auto}
+ .pc-ui .pc-window-sidebar{flex-wrap:wrap}
+}
+@media(max-width:700px){
+ .c3-nav button,.c4-nav button{min-height:44px;max-width:100%;white-space:normal}
+ .c4-seats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .c4-ticket,.c3-photo,.c4-photo{overflow-wrap:anywhere}
+ .pc-ui>.bar{min-height:46px;height:auto}
+ .bar h2,.native-url{min-width:0}
+ .menu-shell :is(article,button){max-width:100%;overflow-wrap:anywhere}
+}
