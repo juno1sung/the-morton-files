@@ -3,7 +3,7 @@
  #start-screen>div,.menu-shell{min-width:0;max-width:100%}
  .purple-home{display:grid;grid-template-columns:minmax(0,1fr);padding:0;min-height:0;aspect-ratio:auto;background:#eee6f8}
  .purple-home::before{content:"";grid-area:1/1;display:block;aspect-ratio:1.6;background:url(assets/home-clean.png) 65% 54%/112% auto no-repeat;border-bottom:2px solid #c5b4da}
- .purple-home .home-title{position:relative;inset:auto;grid-area:1/1;align-self:end;justify-self:start;width:52%;margin:0 0 10% 2%;pointer-events:none}
+ .purple-home .home-title{position:relative;inset:auto;grid-area:1/1;align-self:center;justify-self:start;width:40%;margin:0 0 0 5%;pointer-events:none}
  .purple-home .home-title-image{width:100%;height:auto}
  .purple-home .home-lang{right:5px;top:4px;z-index:2;padding:2px;gap:1px}
  .purple-home .home-lang button{min-width:44px;min-height:40px;padding:4px}
@@ -44,4 +44,9 @@
  .pc-ui>.bar{min-height:46px;height:auto}
  .bar h2,.native-url{min-width:0}
  .menu-shell :is(article,button){max-width:100%;overflow-wrap:anywhere}
+}
+
+@media(max-width:700px){
+ #start-screen:has(.purple-home){min-height:0;padding-block:clamp(12px,3svh,24px)}
+ .purple-home+.home-legal{margin-block:8px 0}
 }
